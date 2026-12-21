@@ -8,7 +8,7 @@ from M5 import *
 import time, struct, network, espnow
 
 # ================= Tuning =================
-PASSPHRASE = ""         # your encrypt_credentials.py passphrase (never commit it to GitHub!)
+PASSPHRASE = "secret"         # your encrypt_credentials.py passphrase (never commit it to GitHub!)
 CREDENTIALS_PATH = "/flash/.credentials.sys"
 WIFI_TIMEOUT_MS = 15000  # give up on the hotspot after this long
 FLIP_FWD = 1        # -1 if tipping forward shows the dot going down
