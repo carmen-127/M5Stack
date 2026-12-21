@@ -17,7 +17,7 @@ from array import array
 import framebuf, time, random, math, struct, network, espnow
 
 # ================= Tuning =================
-PASSPHRASE = ""         # your encrypt_credentials.py passphrase (never commit it to GitHub!)
+PASSPHRASE = "secret"         # your encrypt_credentials.py passphrase (never commit it to GitHub!)
 CREDENTIALS_PATH = "/flash/.credentials.sys"
 WIFI_TIMEOUT_MS = 15000  # give up on the hotspot after this long
 WHEEL_TEST = False       # True = at startup: left wheel forward 1 s, then right wheel forward 1 s
